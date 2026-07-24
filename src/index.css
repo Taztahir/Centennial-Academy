@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-heading: 'Outfit', sans-serif;
+
+  --color-background: #fcfbf8;
+  --color-foreground: #1e241b;
+  
+  --color-primary: #064e3b;
+  --color-primary-foreground: #ffffff;
+  
+  --color-accent: #c27803;
+  --color-accent-foreground: #ffffff;
+
+  --color-muted: #f4f5f0;
+  --color-muted-foreground: #60665d;
+  
+  --color-card: #ffffff;
+  --color-card-foreground: #1e241b;
+
+  --color-border: #eef0eb;
+  --color-input: #eef0eb;
+  --color-ring: #064e3b;
+}
+
+@layer base {
+  body {
+    background-color: #fcfbf8;
+    color: #1e241b;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+/* Scrollbar Utility */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
